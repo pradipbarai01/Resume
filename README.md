@@ -1,4 +1,4 @@
-# Pradip Barai - Portfolio
+# Pradip Barai
 
 First-year BCA Computer Science student at United University, Prayagraj.
 Aspiring SOC / Blue Team Cybersecurity Analyst and Cloud Computing Professional.
